@@ -1,0 +1,11 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Сметы без ответа · Revenue Contract OS</title>
+<link rel="stylesheet" href="style.css">
+<header><div><b><i>↗</i> Revenue Contract OS</b><a href="https://t.me/RevenueContract" target="_blank" rel="noopener">Обсудить пилот ↗</a></div></header>
+<main><small>СТУДИЯ КУХОНЬ　 /　 ДЕМО</small><h1>Сметы без ответа</h1>
+<p>Выберите срок ожидания, проверьте текст и добавьте задачу менеджеру.</p>
+<section><div><label for="days">Без ответа от</label> <select id="days"><option value="3">3 дней</option><option selected value="7">7 дней</option><option value="14">14 дней</option></select></div>
+<div>К проверке<strong id="count"></strong></div><div>Сумма смет в очереди<strong id="sum"></strong></div><div>Задач готово<strong id="ready"></strong></div></section>
+<article><div class="panel"><nav><button id="q">Очередь</button><button id="x">Пропущены</button><button id="y">Задачи</button></nav><div id="list"></div></div>
+<div class="panel detail" id="detail"></div></article>
+<footer><span id="note" role="status">Данные вымышлены. Отправки нет. При обновлении всё сбросится.</span><button id="reset">Сбросить</button><button id="save" disabled>Скачать задачи ↓ CSV</button></footer></main>
+<script src="rules.js"></script><script src="app.js"></script></html>

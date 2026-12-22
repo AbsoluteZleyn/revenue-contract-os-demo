@@ -1,0 +1,7 @@
+const test=require('node:test')
+const assert=require('node:assert/strict')
+const {reason,csv}=require('./docs/rules')
+test('inclusive wait threshold',()=>assert.equal(reason({age:7},7),''))
+test('recent quote',()=>assert.ok(reason({age:6},7)))
+test('exclusion overrides age',()=>assert.equal(reason({age:30,block:'opt out'},3),'opt out'))
+test('CSV escapes formula prefixes and quotes',()=>assert.ok(csv([{text:' =A1;"a"'}]).endsWith('"\' =A1;""a"""')))
