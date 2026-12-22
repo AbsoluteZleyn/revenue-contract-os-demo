@@ -1,5 +1,7 @@
 # Revenue Contract OS · Quote follow-up
 
+[**Открыть демо в браузере ↗**](https://absolutezleyn.github.io/revenue-contract-os-demo/)　·　[Скачать ZIP](https://github.com/AbsoluteZleyn/revenue-contract-os-demo/archive/refs/heads/main.zip)
+
 A free, browser-only demo for custom kitchen studios. Review unanswered estimates, see why some clients should be skipped and export a manager's task list. No account or API keys required.
 
 ## Сметы без ответа
